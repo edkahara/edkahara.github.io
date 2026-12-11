@@ -79,7 +79,8 @@
     .button.small { padding: .4rem .85rem; font-size: .9rem; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .button.secondary { background: transparent; color: var(--text); border: 1px solid var(--line); }
-    section { padding: 2.5rem 0; }
+    section { padding: .8333rem 0; }
+    .card:last-child, .role:last-child { margin-bottom: 0; }
     h2 { font-size: 1.5rem; margin: 0 0 1.25rem; }
     h3 { font-size: 1.2rem; margin: 0 0 .25rem; }
     .card {
@@ -148,36 +149,27 @@
 
         <article class="card">
           <h3>Squadra</h3>
-          <p class="meta">Shift planning, time tracking and team management for businesses with shift workers · web and mobile apps · about 14,000 users · built at Ganz Digital</p>
+          <p class="meta">Shift planning and time tracking for businesses with shift workers · about 14,000 users · Ganz Digital</p>
           <a class="shot-link" href="https://squadra.work" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img class="shot" src="images/squadra.jpg" width="1200" height="656" loading="lazy" alt="Squadra’s home page: the headline “The app for shift work” above screenshots of the schedule and the mobile app."></a>
-          <p>I built the web and mobile apps and owned the architecture and implementation from the start through the initial production launch, and I have kept working on it since.</p>
-          <h4>Automated billing</h4>
-          <p>Invoices to the companies using Squadra used to be sent by hand. I built the system that calculates what each company owes and uses Payrexx to send the invoice and collect payment.</p>
-          <h4>Performance</h4>
-          <p>I cut load times on the web and mobile apps by 25% by improving how data is fetched and removing unnecessary requests.</p>
+          <p>I built the first version of the mobile app, the automated billing system, and integrations with services such as Payrexx and Bexio.</p>
           <ul class="tags" aria-label="Topics">
-            <li>Web and mobile</li>
+            <li>Mobile</li>
             <li>Billing</li>
             <li>Payrexx</li>
-            <li>Performance</li>
+            <li>Bexio</li>
           </ul>
           <p class="links"><a class="button small secondary" href="https://squadra.work" target="_blank" rel="noopener noreferrer" aria-label="View site Squadra (opens in a new tab)">View site</a></p>
         </article>
 
         <article class="card">
           <h3>Caveo</h3>
-          <p class="meta">Swiss financial-planning firm · web and mobile apps · client work at Ganz Digital</p>
+          <p class="meta">Swiss financial-planning firm · Ganz Digital</p>
           <a class="shot-link" href="https://caveo.ch" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img class="shot" src="images/caveo.jpg" width="1200" height="656" loading="lazy" alt="Caveo’s home page: a headline about financial planning next to a diagram of the topics a financial plan connects."></a>
-          <p>I built web and mobile apps for Caveo.</p>
-          <h4>Insurance purchasing system</h4>
-          <p>I led two engineers in designing and building the insurance purchasing system in Caveo’s mobile app, which has about 11,000 users. I oversaw the architecture, implementation and delivery.</p>
-          <h4>AI email-processing pipeline</h4>
-          <p>For Caveo’s insurance broker platform I built a Node.js pipeline that reads documents, classifies emails and documents, and drafts replies. It also matches emails to clients and extracts data into the database.</p>
-          <p>Drafts are saved to a folder in the staff’s mailbox, so a person reviews them before anything is sent.</p>
+          <p>I built the revamped mobile app, an insurance purchasing system, and an automated email-processing pipeline using Mistral and Gemini Decision 1.</p>
           <ul class="tags" aria-label="Topics">
-            <li>Node.js</li>
+            <li>Mobile</li>
+            <li>Insurance</li>
             <li>AI</li>
-            <li>Web and mobile</li>
           </ul>
           <p class="links"><a class="button small secondary" href="https://caveo.ch" target="_blank" rel="noopener noreferrer" aria-label="View site Caveo (opens in a new tab)">View site</a></p>
         </article>
@@ -185,22 +177,21 @@
 
         <article class="card">
           <h3>Stouch</h3>
-          <p class="meta">A regional marketplace app that connects local service businesses with their customers · web and mobile apps · built at Ganz Digital</p>
+          <p class="meta">Regional marketplace app for local service businesses and their customers · Ganz Digital</p>
           <a class="shot-link" href="https://stou.ch" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img class="shot" src="images/stouch.jpg" width="1200" height="656" loading="lazy" alt="Stouch’s home page, in German: the headline “Der regionale Marktplatz” with a list of benefits and app store buttons."></a>
-          <p>I built the web and mobile apps and owned the architecture and implementation from inception through the initial production launch.</p>
-          <p>The platform lets customers and local businesses share files such as quotes and invoices, chat, send requests and orders, and use a built-in calendar.</p>
+          <p>I built the first version of the web and mobile apps, and an automated messaging system.</p>
           <ul class="tags" aria-label="Topics">
             <li>Web and mobile</li>
-            <li>Marketplace</li>
+            <li>Messaging</li>
           </ul>
           <p class="links"><a class="button small secondary" href="https://stou.ch" target="_blank" rel="noopener noreferrer" aria-label="View site Stouch (opens in a new tab)">View site</a></p>
         </article>
 
         <article class="card">
           <h3>Derfinanzplaner</h3>
-          <p class="meta">Website of a Swiss financial planner · built at Ganz Digital</p>
+          <p class="meta">Website of a Swiss financial planner · Ganz Digital</p>
           <a class="shot-link" href="https://derfinanzplaner.ch" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img class="shot" src="images/derfinanzplaner.jpg" width="1200" height="656" loading="lazy" alt="Derfinanzplaner’s home page, in German: a headline about explaining financial planning, next to a photo of the podcast host."></a>
-          <p>A website that hosts a podcast, opinion articles and talks. I owned its architecture and implementation through the initial production launch.</p>
+          <p>I built the first version of the site and maintained it for a long time.</p>
           <p class="links"><a class="button small secondary" href="https://derfinanzplaner.ch" target="_blank" rel="noopener noreferrer" aria-label="View site Derfinanzplaner (opens in a new tab)">View site</a></p>
         </article>
 
@@ -208,12 +199,10 @@
           <h3>BriteCore</h3>
           <p class="meta">Cloud software for property and casualty insurers · integrations team · July 2019 – April 2020</p>
           <a class="shot-link" href="https://britecore.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img class="shot" src="images/britecore.jpg" width="1200" height="656" loading="lazy" alt="BriteCore’s home page: a description of its cloud-native core platform for property and casualty insurers, over a photo of an office."></a>
-          <p>I worked in an international remote engineering team and maintained integrations with external compliance networks, including OFAC and LexisNexis, which are used to verify compliance when processing policies worldwide.</p>
-          <p>I also fixed critical defects found by automated tests, keeping the work within the company’s security and quality standards.</p>
+          <p>I maintained integrations with external compliance networks, including OFAC and LexisNexis, which are used to verify compliance when processing policies worldwide.</p>
           <ul class="tags" aria-label="Topics">
             <li>Integrations</li>
             <li>Compliance</li>
-            <li>Remote team</li>
           </ul>
           <p class="links"><a class="button small secondary" href="https://britecore.com" target="_blank" rel="noopener noreferrer" aria-label="View site BriteCore (opens in a new tab)">View site</a></p>
         </article>
@@ -261,9 +250,7 @@
         <div class="role">
           <p><strong>Software Engineer, Integrations Team</strong>, <a href="https://britecore.com" target="_blank" rel="noopener noreferrer">BriteCore<span class="sr-only"> (opens in a new tab)</span></a> (Missouri, USA)</p>
           <p class="when">July 2019 – April 2020</p>
-          <p class="meta">BriteCore makes cloud software for property and casualty insurers. I maintained integrations with external compliance networks, including OFAC and LexisNexis.</p>
         </div>
-        <p class="meta">Across these roles I also integrated third-party services including Payrexx, Branch.io, Pipedrive, Algolia and Calendly, and mentored three engineers through their internships.</p>
       </section>
 
       <section id="contact" aria-labelledby="contact-title">
